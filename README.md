@@ -277,6 +277,18 @@ UI-TARS Desktop is a native GUI agent for your local computer, driven by [UI-TAR
 
 See [Quick Start](./docs/quick-start.md)
 
+#### Local Dev (One-Click Setup)
+
+```bash
+bash scripts/setup-ui-tars-desktop.sh
+pnpm dev:ui-tars
+```
+
+Notes:
+- The setup script installs dependencies and downloads the Electron binary using a mirror. Override with `ELECTRON_MIRROR=...` if needed.
+- On macOS, grant **Accessibility** and **Screen Recording** permissions to the app.
+- The renderer dev server binds to `127.0.0.1` to avoid `EPERM` on `::1`. You can adjust in `apps/ui-tars/electron.vite.config.ts` if required.
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md).

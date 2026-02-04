@@ -274,6 +274,18 @@ UI-TARS Desktop 是一个由 [UI-TARS](https://github.com/bytedance/UI-TARS) 和
 
 参见 [Quick Start](./docs/quick-start.md)
 
+#### 本地开发（一键初始化）
+
+```bash
+bash scripts/setup-ui-tars-desktop.sh
+pnpm dev:ui-tars
+```
+
+说明：
+- 脚本会安装依赖并使用镜像下载 Electron 二进制，可通过 `ELECTRON_MIRROR=...` 覆盖。
+- macOS 需要授予 **辅助功能** 和 **屏幕录制** 权限。
+- 渲染进程开发服务器绑定到 `127.0.0.1` 以避免 `::1` 的 `EPERM`，如需调整可修改 `apps/ui-tars/electron.vite.config.ts`。
+
 ## Contributing
 
 参见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
